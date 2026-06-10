@@ -4,6 +4,14 @@
 
 Press ⌘E or click Edit in the top bar to move from preview into the source editor. The same key takes you back. The editor is built on CodeMirror, with Markdown syntax highlighting and its own search (press ⌘F while editing).
 
+## Split view
+
+Press ⌘⇧E, or click Split in the top bar, for the editor and the live preview side by side. As you type on the left, the preview on the right keeps up, and the two panes scroll together so the preview follows wherever you are in the source. The formatting toolbar and shortcuts work here too.
+
+## Attaching images
+
+Paste an image from the clipboard, or drag an image file onto the editor, and Markappoly saves it into an `assets/` folder next to your document and inserts the Markdown reference for you. The image then shows in the preview. The document needs to be saved first, so Markappoly knows where the `assets/` folder belongs.
+
 ## The formatting toolbar
 
 A toolbar appears above the editor in edit mode. Each button applies Markdown to your current selection so you don't have to remember the syntax:

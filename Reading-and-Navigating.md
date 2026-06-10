@@ -18,6 +18,22 @@ The sidebar lists the document's headings as an outline. Click any heading to ju
 
 Press ⌘F to search the open file. Matches are highlighted as you type so you can step through them.
 
+## Searching a whole folder
+
+Once you have opened a folder (⌘⇧O), a search box appears at the top of the sidebar. Type into it and Markappoly searches every Markdown file in that folder, listing each match with its file name, line number, and a snippet of the line. Click a result to open that file and jump to the line. This turns a folder of notes into something you can quickly look things up in.
+
+## GitHub-style alerts
+
+Blockquotes that start with an alert marker render as coloured callouts, the same way they do on GitHub:
+
+    > [!NOTE]
+    > Useful information that deserves attention.
+
+    > [!TIP]
+    > A helpful suggestion.
+
+The supported types are `[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, and `[!CAUTION]`, each with its own colour and label.
+
 ## Word count and reading time
 
 The status bar along the bottom shows the word count and an estimated reading time, counted at about 200 words a minute.
@@ -29,3 +45,7 @@ If you edit a file in another program while it's open in Markappoly, the preview
 ## Ticking task checkboxes
 
 Task list items render as real checkboxes. Tick one in the preview and Markappoly writes the change back into the source, flipping `[ ]` to `[x]`. That marks the document as edited, ready for you to save.
+
+## Present mode
+
+Press ⌘⇧P (or the ▶ button in the top bar) to turn the document into a slideshow. Markappoly splits it into slides on each thematic break, the `---` lines you write between sections. Use the arrow keys, Page Up and Page Down, or click the left and right halves of the screen to move between slides. The counter at the bottom shows where you are. Press Escape to leave.

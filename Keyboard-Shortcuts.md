@@ -23,6 +23,8 @@ These use the Command (⌘) key on macOS. On Windows and Linux, use Ctrl instead
 | Action | Shortcut |
 | ------ | -------- |
 | Toggle edit and preview | ⌘E |
+| Toggle split view | ⌘⇧E |
+| Start presentation | ⌘⇧P |
 | Toggle sidebar | ⌘\ |
 | Find in document | ⌘F |
 | Zoom in | ⌘+ |

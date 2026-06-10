@@ -23,6 +23,10 @@ Markappoly reads `.md`, `.markdown`, `.mdown`, `.mkd`, `.mkdn`, and `.txt` files
 
 When the app starts with nothing open, it shows a short welcome document so you have something to look at.
 
+## Reopening recent files
+
+The File menu has an **Open Recent** submenu listing the files you've opened lately, so you can jump back into a document without hunting for it again. Choose **Clear Recently Opened** at the bottom to empty the list.
+
 ## Stay up to date
 
 Markappoly checks for a newer version each time it launches. When one is available it asks first, and only downloads and restarts if you say yes. After the first install you never have to hunt down a new build by hand.
