@@ -32,7 +32,20 @@ Blockquotes that start with an alert marker render as coloured callouts, the sam
     > [!TIP]
     > A helpful suggestion.
 
-The supported types are `[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, and `[!CAUTION]`, each with its own colour and label.
+The supported types are `[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, and `[!CAUTION]`, each with its own colour and label. Obsidian's extra names (`[!info]`, `[!question]`, `[!danger]`, `[!bug]`, and the rest) work too, coloured like their closest match.
+
+Two extras borrowed from Obsidian:
+
+- Put a title after the marker (`> [!TIP] Read this first`) and it replaces the standard label.
+- Add `-` after the marker (`> [!NOTE]-`) and the callout collapses to its title; a click opens it. Use `+` for one that starts open but can still be folded.
+
+## Highlights and comments
+
+Wrap text in `==double equals==` and it renders highlighted. Anything between `%%` markers is a comment: visible in the source, never in the preview.
+
+## Frontmatter and properties
+
+A document that starts with a YAML block (`---` on the first line, `---` at the end of the block) gets a header above the preview showing its title, description, date, and tags. Click **Edit** on that header to change the values in place: text fields for strings, a checkbox for true and false, comma-separated input for lists. You can add and remove keys from the same panel. Every change is written straight back into the YAML, and the document marks itself edited so you can save. For a document without frontmatter, run "Add properties" from the quick switcher's command list to create the block.
 
 ## Word count and reading time
 

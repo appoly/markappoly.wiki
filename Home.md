@@ -8,6 +8,7 @@ This manual walks through what the app does and how to drive it.
 
 - [Getting started](Getting-Started): install it, open your first file, keep it updated
 - [Reading and navigating](Reading-and-Navigating): preview, themes, zoom, outline, find, live reload
+- [Linked notes](Linked-Notes): wiki links, backlinks, embeds, tags, the quick switcher, and the graph
 - [Editing and formatting](Editing-and-Formatting): the editor and its toolbar
 - [Math and diagrams](Math-and-Diagrams): KaTeX and Mermaid
 - [Exporting](Exporting): Text, HTML, JSON, Word, and PDF

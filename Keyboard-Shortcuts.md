@@ -10,6 +10,7 @@ These use the Command (⌘) key on macOS. On Windows and Linux, use Ctrl instead
 | Open folder | ⌘⇧O |
 | Save | ⌘S |
 | Reload from disk | ⌘R |
+| Bookmark file | ⌘D |
 
 ## Tabs
 
@@ -22,9 +23,11 @@ These use the Command (⌘) key on macOS. On Windows and Linux, use Ctrl instead
 
 | Action | Shortcut |
 | ------ | -------- |
+| Quick switcher | ⌘P |
 | Toggle edit and preview | ⌘E |
 | Toggle split view | ⌘⇧E |
 | Start presentation | ⌘⇧P |
+| Local graph | ⌘⇧G |
 | Toggle sidebar | ⌘\ |
 | Find in document | ⌘F |
 | Zoom in | ⌘+ |

@@ -25,6 +25,10 @@ A toolbar appears above the editor in edit mode. Each button applies Markdown to
 
 Three of these also have shortcuts: ⌘B for bold, ⌘I for italic, and ⌘K for a link.
 
+## Autocomplete for links and tags
+
+Type `[[` and the editor lists the notes in your open folder; keep typing to filter, press Enter to insert the link with its closing brackets. Type `#` and it suggests tags already used in the folder. Both need a folder open (⌘⇧O), since that's where the suggestions come from. There's more on wiki links in [Linked notes](Linked-Notes).
+
 ## Save
 
 Press ⌘S to save. If the document has never been saved, Markappoly asks where to put it and defaults to a `.md` extension. A dot next to the file name in the tab and the status bar means you have unsaved changes.
