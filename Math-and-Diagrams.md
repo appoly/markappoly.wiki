@@ -14,7 +14,7 @@ A display block stands on its own:
     \int_0^\infty e^{-x^2}\,dx = \frac{\sqrt{\pi}}{2}
     $$
 
-The math renders live in the preview, the way any LaTeX-aware tool would show it.
+The math renders in the preview, and with live formatting on it renders in the editor too, switching back to its source when you put the cursor on it. To insert a math block from the editor, type `/math` on an empty line.
 
 ## Diagrams with Mermaid
 
@@ -26,6 +26,6 @@ A fenced code block tagged `mermaid` renders as a diagram instead of code. For e
       B --> C[Export]
     ```
 
-That draws a small flowchart in the preview. Mermaid handles flowcharts, sequence diagrams, Gantt charts, and more; the [Mermaid documentation](https://mermaid.js.org) has the full syntax.
+That draws a small flowchart in the preview. In the editor, `/mermaid` inserts a starter diagram. Exports include diagrams too: as SVG in HTML, and as images in Word and Pandoc formats. Mermaid handles flowcharts, sequence diagrams, Gantt charts, and more; the [Mermaid documentation](https://mermaid.js.org) has the full syntax.
 
 Diagrams run with Mermaid's strict security setting, so a diagram can't execute scripts or reach outside the document.

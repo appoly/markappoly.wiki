@@ -1,21 +1,28 @@
 # Exporting
 
-Open the Export menu in the top bar, or use the File and Export submenu, and pick a format. Markappoly exports whichever document you're currently looking at.
+Click Export in the toolbar, or use File → Export, and pick a format. Markappoly exports the document you're looking at, and the result matches the preview.
 
-- **Text (.txt)** saves the raw Markdown source as a plain text file.
-- **HTML (.html)** renders the document to a self-contained, styled web page you can open in any browser. The styling is baked into the file, so it stands on its own.
-- **JSON (.json)** writes the document's syntax tree (its mdast representation) as formatted JSON. This is handy when you want to process the structure in another tool.
-- **Word (.docx)** produces a Microsoft Word document. Markappoly asks where to save it.
-- **PDF** goes through your system print dialog. The app switches to preview and opens Print, where you choose "Save as PDF" (or print on paper). The PDF then matches what you see on screen.
+- Text (.txt) saves the raw Markdown source.
+- HTML (.html) saves a single, self-contained web page. Images are embedded in the file, diagrams are drawn as SVG, and math renders without an internet connection, so the file works anywhere on its own.
+- JSON (.json) saves the document's syntax tree (its mdast representation) as formatted JSON, for processing the structure in another tool.
+- Word (.docx) produces a Word document that keeps callouts, highlights, images, Mermaid diagrams and equations.
+- PDF goes through your system's print dialog, where you choose Save as PDF (or print on paper). Markappoly waits for diagrams and fonts to finish loading before it opens the dialog.
 
-For every format except PDF, Markappoly suggests a file name based on the open document and lets you choose where it lands.
+For every format except PDF, Markappoly suggests a file name based on the document and lets you choose where it goes. If the document refers to images that can't be found, it lists them and asks before exporting.
 
 ## Copy as HTML
 
-The Edit menu has a **Copy as HTML** item. It copies the rendered document to the clipboard as rich text, so you can paste it formatted straight into an email, a Google Doc, Slack, or anywhere else that accepts rich text, without saving a file.
+Choose Copy as HTML from the Edit menu, or run it from the command list (⌘K). It copies the rendered document to the clipboard as rich text, so you can paste it formatted into an email, a Google Doc, Slack, or anywhere else that accepts rich text.
 
 ## More formats with Pandoc
 
-If you have [Pandoc](https://pandoc.org) installed, the Export menu gains a "Via Pandoc" group with extra formats: RTF, EPUB, LaTeX, and Pandoc's own Word and PDF output. Markappoly hands your Markdown to Pandoc and saves the result where you choose. These options only appear when Pandoc is found on your system.
+If [Pandoc](https://pandoc.org) is installed, the Export menu gains a Via Pandoc group with RTF, EPUB, LaTeX, and Pandoc's own Word and PDF output. Markappoly only shows these options when it finds Pandoc on your system.
 
-Pandoc's PDF output needs a LaTeX engine installed as well; if one isn't present, that single option reports an error while the others still work. When you don't have Pandoc at all, the built-in exports above cover the common cases.
+Pandoc exports match the preview too:
+
+- embedded notes are included and wiki links read as plain text
+- `==highlights==` stay highlighted and callouts keep their titles
+- Mermaid diagrams appear as images, and images next to your document are found
+- the frontmatter title and author become the document's title and author
+
+Pandoc's PDF output also needs a LaTeX engine. Without one, that option reports an error while the other formats still work.
